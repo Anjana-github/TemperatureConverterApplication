@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.TempConverter" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
